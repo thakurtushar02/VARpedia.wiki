@@ -1,3 +1,3 @@
-Welcome to the Wiki_Speak wiki!
+# Welcome to the Wiki_Speak wiki!
 
-Edits of individuals will be somewhere. Don't know where yet...
+Edits of individuals will be in their respective Wiki pages!
