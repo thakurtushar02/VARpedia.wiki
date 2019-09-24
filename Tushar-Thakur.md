@@ -4,6 +4,7 @@
 - Added ability to edit the text - add or remove characters and lines.  
 - Fixing issues with name checking.  
 - Added ability to preview highlighted sections of the text in a speech synthesiser.
+- Change GUI sizes to fit better.
 ### 22/09/2019
 - Merged Code with Jacinta and Lynette
 - Fixed Merge issues
