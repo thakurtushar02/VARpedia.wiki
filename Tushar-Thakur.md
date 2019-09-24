@@ -13,5 +13,5 @@
 - Added progress bar to relevant areas to improve GUI.  
 - Improved text fields (disallowing certain characters from being inputted entirely).  
 ### 14/09/2019
-- Merged Assignment 2 of Jacinta, Lynette, and I, and created a base for Assignment 3
+- Created a base for Assignment 3 using Assignment 2.
 
