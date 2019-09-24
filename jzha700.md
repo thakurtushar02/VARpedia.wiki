@@ -1,5 +1,7 @@
 # Hi, this is Jacinta's wiki page
 
-## Edit History:
+## Edit History
 
-Beginning - Implemented video player using MediaPlayer.
+### Beginning
+
+Implemented video player using MediaPlayer.
