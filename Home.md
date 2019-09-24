@@ -1,0 +1,3 @@
+Welcome to the Wiki_Speak wiki!
+
+Edits of individuals will be somewhere. Don't know where yet...
