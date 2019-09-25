@@ -1,4 +1,8 @@
 # Assignment 3 Work Log
+## 25/09/19
+* Removed extra festival voices and replaced with espeak due to the 'no file' rule and issues with unknown words
+* Changed creation tab in GUI by moving preview pop up features into the main tab (text area, voice selection, buttons)
+* Added a slider for picture input
 ## 24/09/19
 * Pulled from Tushar's branch to work on changing voice on preview audio
 * Added combo box to preview pop-up to allow voice selection
