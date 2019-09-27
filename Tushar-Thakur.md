@@ -1,5 +1,9 @@
 # Wiki Page - Tushar Thakur
 ## Edit History
+### 28/07/2019
+- Home tab filled up
+- Added symbols on most buttons
+- Joining more GUI together
 ### 27/07/2019
 - Added ability to go back to original state of GUI after finishing creation
 - Name validity checking
