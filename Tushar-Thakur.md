@@ -2,6 +2,7 @@
 ## Edit History
 ### 27/07/2019
 - Added ability to go back to original state of GUI after finishing creation
+- Name validity checking
 ### 26/07/2019
 - Pulled from Lynette's branch
 - Added preview restrictions (less than 30 words at a time)
