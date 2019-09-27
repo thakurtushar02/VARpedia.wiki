@@ -1,9 +1,7 @@
 # Wiki Page - Tushar Thakur
 ## Edit History
-### 28/07/2019
-- Home tab filled up
-- Added symbols on most buttons
-- Joining more GUI together
+### 28/07/2019 (Group meeting)
+
 ### 27/07/2019
 - Added ability to go back to original state of GUI after finishing creation
 - Name validity checking
@@ -14,6 +12,9 @@
 - Can combine audio files from ListView into one wav file
 - Deleting intermediate files which are created but are not the final creation
 - Removed some more unnecessary code
+- Home tab filled up
+- Added symbols on most buttons
+- Joining more GUI together
 ### 26/07/2019
 - Pulled from Lynette's branch
 - Added preview restrictions (less than 30 words at a time)
