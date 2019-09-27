@@ -1,5 +1,12 @@
 # Wiki Page - Tushar Thakur
 ## Edit History
+### 26/07/2019
+- Merged from Lynette's branch
+- Added preview restrictions (less than 30 words at a time)
+- Removed unnecessary code from Assignment 2
+- GUI overhaul
+- Adding implementation of several buttons - (Up, Down, Remove)
+- Fixed height issues and other GUI bugs
 ### 24/09/2019  
 - Added ability to edit the text - add or remove characters and lines.  
 - Fixing issues with name checking.  
