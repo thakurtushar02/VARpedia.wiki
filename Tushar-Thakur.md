@@ -1,7 +1,7 @@
 # Wiki Page - Tushar Thakur
 ## Edit History
 ### 26/07/2019
-- Merged from Lynette's branch
+- Pulled from Lynette's branch
 - Added preview restrictions (less than 30 words at a time)
 - Removed unnecessary code from Assignment 2
 - GUI overhaul
