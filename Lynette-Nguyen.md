@@ -1,7 +1,8 @@
 # Assignment 3 Work Log
 ## 28/09/19 - Group Meeting
 * Fixing merge conflicts
-* 
+* Fixed Overwrite button
+* Cleaned up file structure
 ## 27/09/19
 * Added audio playing functionality when double clicking audio in list view
 * Added video creation and video/audio combining to Combine method
