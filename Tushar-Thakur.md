@@ -1,15 +1,16 @@
 # Wiki Page - Tushar Thakur
 ## Edit History
+### 29/07/2019
+- Delete button now properly works with spaces
+- Fixed overwrite button
 ### 28/07/2019 (Group meeting)
 - Merged all three branches
 - Fixed merge issues
-- Fixed overwrite button
 - Fixed GUI issues
 - Allow user to enter space in name
 - Flickr images work
 - Fixed some bash searches
 - Removed more unnecessary code
-- Delete button now properly works with spaces
 - Added supporting libraries
 - Added README
 ### 27/07/2019
