@@ -27,4 +27,5 @@
 
 ## 28/09/19
 
+* Changed video text to be black bordered so that it can be seen in a light background
 * Renaming slidemaker to imagemanager - more appropriate name
