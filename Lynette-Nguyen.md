@@ -5,6 +5,7 @@
 ## 27/09/19
 * Added audio playing functionality when double clicking audio in list view
 * Added video creation and video/audio combining to Combine method
+* Fixed GUI bug
 ## 25/09/19 - Group Meeting
 * Removed extra festival voices and replaced with espeak due to the 'no file' rule and issues with unknown words
 * Changed creation tab in GUI by moving preview pop up features into the main tab (text area, voice selection, buttons)
