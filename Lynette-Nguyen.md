@@ -1,10 +1,13 @@
 # Assignment 3 Work Log
+## 29/09/19
+* Made Javadoc comments on Create.java and Popup.java
 ## 28/09/19 - Group Meeting
-* Fixing merge conflicts
+* Fixed merge conflicts
 * Fixed Overwrite button
 * Cleaned up file structure
+* Fixed bugs associated with spaces in input
 ## 27/09/19
-* Added audio playing functionality when double clicking audio in list view
+* Added audio playing functionality when double-clicking audio in list view
 * Added video creation and video/audio combining to Combine method
 * Fixed GUI bug
 ## 25/09/19 - Group Meeting
