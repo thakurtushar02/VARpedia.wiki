@@ -1,31 +1,44 @@
-# Hi, this is Jacinta's wiki page
+# Jacinta's Wiki Page
 
-## 11/09/19
+## Work History
 
-* Commit assignment 2 to branches
+### 29/09/19
 
-## 20/09/19
+* Merged master to my branch
 
-* Added new Video class and moved ffplay there
-* Implemented Video.java with MediaPlayer and renamed Video --> VideoPlayer
-* Small tweaking and added comments
-* Some debugging for overwrite function
+### 28/09/19 - Group Meeting
 
-## 22/09/19
+* Changed video text to be white with black border so that it can be seen in a light background
+* Renaming SlideMaker --> ImageManager - more appropriate name
+* Merged branches into master and debugging
+* Fixed video making issues in ffmpeg (with one and two images not playing properly in MediaPlayer)
+* Copied ffmpeg code onto Tushar's computer and pushed from there
+* Fixed search and save functionality when there are spaces
 
-* Merging with Tushar and Lynette's functionalities
-* Add multi-select functionality to listview of lines
+### 27/09/19
 
-## 25/09/19
+* Implemented making video from downloaded images, still a WIP
+
+### 25/09/19
 
 * Implemented downloading images using Flickr API
 * Debugging overwrite functionality again
 
-## 27/09/19
+### 22/09/19 - Group Meeting
 
-* Implemented making video from downloaded images, still a WIP
+* Merging with Tushar and Lynette's functionalities
+* Fix merging conflicts
+* Debugging merged code
+* Add multi-select functionality to listview of lines
 
-## 28/09/19
+### 20/09/19
 
-* Changed video text to be black bordered so that it can be seen in a light background
-* Renaming slidemaker to imagemanager - more appropriate name
+* Added new Video class and moved ffplay there
+* Implemented Video.java with MediaPlayer
+* Renamed Video.java --> VideoPlayer.java
+* Small tweaking and added comments
+* Some debugging for overwrite function
+
+### 11/09/19 - Group Meeting
+
+* Commit assignment 2 to branches
