@@ -1,3 +1,3 @@
 # Welcome to the Wiki_Speak wiki!
 
-Edits of individuals will be in their respective Wiki pages!
+To see changes made my each contributor, click on their Wiki page on the right.
