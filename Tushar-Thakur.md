@@ -3,6 +3,8 @@
 ### 29/07/2019
 - Delete button now properly works with spaces
 - Fixed overwrite button
+- Not allowing more bad characters to be inputted at all
+- Progress bar now embedded onto main stage
 ### 28/07/2019 (Group meeting)
 - Merged all three branches
 - Fixed merge issues
