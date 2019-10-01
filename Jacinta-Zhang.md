@@ -5,15 +5,17 @@
 ### 29/09/19
 
 * Merged master to my branch
+* Added javadoc comments to VideoPlayer.java, ImageManager.java and View.java
+* Pushed to master branch
 
 ### 28/09/19 - Group Meeting
 
 * Changed video text to be white with black border so that it can be seen in a light background
-* Renaming SlideMaker --> ImageManager - more appropriate name
+* Renaming SlideMaker.java --> ImageManager.java - more appropriate name
 * Merged branches into master and debugging
 * Fixed video making issues in ffmpeg (with one and two images not playing properly in MediaPlayer)
 * Copied ffmpeg code onto Tushar's computer and pushed from there
-* Fixed search and save functionality when there are spaces
+* Fixed search and save functionality when there are spaces in term or name
 
 ### 27/09/19
 
@@ -21,7 +23,8 @@
 
 ### 25/09/19
 
-* Implemented downloading images using Flickr API
+* Get API Key from Flickr and store in txt file
+* Implemented downloading images using Flickr API in new class SlideMaker
 * Debugging overwrite functionality again
 
 ### 22/09/19 - Group Meeting
@@ -29,14 +32,16 @@
 * Merging with Tushar and Lynette's functionalities
 * Fix merging conflicts
 * Debugging merged code
-* Add multi-select functionality to listview of lines
+* Add multi-select functionality to ListView of lines
 
 ### 20/09/19
 
 * Added new Video class and moved ffplay there
 * Implemented Video.java with MediaPlayer
+* Added Play/Pause, Mute/Unmute, skip Forward/Backward functionalities
+* Set up auto close
 * Renamed Video.java --> VideoPlayer.java
-* Small tweaking and added comments
+* Fixed some bugs in MediaPlayer and added comments
 * Some debugging for overwrite function
 
 ### 11/09/19 - Group Meeting
