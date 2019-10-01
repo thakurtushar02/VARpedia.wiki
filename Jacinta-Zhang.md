@@ -2,6 +2,11 @@
 
 ## Work History
 
+### 02/10/19
+
+* Started changing font sizes for more consistency across tabs
+* Added classes to application.css for formatting
+
 ### 29/09/19
 
 * Merged master to my branch
