@@ -2,6 +2,11 @@
 
 ## Work History
 
+### 03/10/19
+
+* Renamed Wiki Speak --> VARpedia
+* Changing look and feel of GUI using application.css
+
 ### 02/10/19
 
 * Started changing font sizes for more consistency across tabs
