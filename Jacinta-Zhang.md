@@ -2,6 +2,10 @@
 
 ## Work History
 
+### 08/10/19
+* Disable buttons (search, play, save, moveup, movedown, delete and combine) when not needed
+* Resizing ListView for new font size
+
 ### 03/10/19
 
 * Renamed Wiki Speak --> VARpedia
