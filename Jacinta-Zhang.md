@@ -2,6 +2,9 @@
 
 ## Work History
 
+### 11/10/19
+* Helped Tushar with loading custom font in css
+
 ### 08/10/19
 * Disable buttons (search, play, save, moveup, movedown, delete and combine) when not needed
 * Resizing ListView for new font size
