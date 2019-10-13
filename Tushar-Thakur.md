@@ -1,5 +1,27 @@
 # Wiki Page - Tushar Thakur
 ## Edit History
+### 13/10/2019
+- Added Basic mode and Advanced mode
+- Basic mode skips many areas of creation creating
+- ProgressBar UI now matches the look and feel of the app
+### 12/10/2019 (Group meeting)
+- Fixing merge issues
+- Updating Buttons and Combobox look
+- Making Tabs and TabPane take up all of top screen
+- Added more css styles for TextArea and ScrollBars
+- Fixed a bug with files not being shown
+- Fixed Overwrite button
+### 11/10/2019
+- Home screen now lets you click to different tabs
+- Text changes to fit kid friendly UI
+- Changing how TextFields, buttons, and lists look
+- Popups now have same look and feel as the main application.
+### 10/10/2019
+- Not allowing certain words to be searched (Kid safe search)
+- Kid friendly Home page
+- GUI Look and feel improvements
+- Made unnecessary files hidden
+- Added custom font
 ### 29/07/2019
 - Delete button now properly works with spaces
 - Fixed overwrite button
@@ -15,7 +37,7 @@
 - Removed more unnecessary code
 - Added supporting libraries
 - Added README
-### 27/07/2019
+### 27/09/2019
 - Added ability to go back to original state of GUI after finishing creation
 - Name validity checking
 - Added some colour
@@ -28,7 +50,7 @@
 - Home tab filled up
 - Added symbols on most buttons
 - Joining more GUI together
-### 26/07/2019
+### 26/09/2019
 - Pulled from Lynette's branch
 - Added preview restrictions (less than 30 words at a time)
 - Removed unnecessary code from Assignment 2
