@@ -11,6 +11,7 @@
 - Added more css styles for TextArea and ScrollBars
 - Fixed a bug with files not being shown
 - Fixed Overwrite button
+-UI now correctly waits for getPics() method
 ### 11/10/2019
 - Home screen now lets you click to different tabs
 - Text changes to fit kid friendly UI
