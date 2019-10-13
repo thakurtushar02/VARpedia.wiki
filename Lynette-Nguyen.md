@@ -1,4 +1,16 @@
 # Assignment 3 Work Log
+## 13/10/11
+* Added video component to the learning tab
+* Added functionality to create questions based on pre-existing creations
+## 12/10/19 - Group Meeting
+* Discussion on the look and feel of the GUI
+* Added Question.java and Questions.java classes to support quiz functionality
+## 11/10/19
+* Added Learn.java class for learning component and implemented basic GUI features
+## 09/10/19 - Group Meeting
+* Discussed new features to add to the application 
+* Designated new tasks (I was assigned the learning component)
+* Brainstormed a design for the GUI
 ## 29/09/19
 * Made Javadoc comments on Create.java and Popup.java
 ## 28/09/19 - Group Meeting
