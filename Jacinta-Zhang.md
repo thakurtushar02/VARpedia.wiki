@@ -2,8 +2,24 @@
 
 ## Work History
 
+### 13/10/19
+* Implemented music selection
+* Merged online and debugging together
+* Test beta
+* Size readjustments
+* New runnable jar file
+
+### 12/10/19 - Group Meeting
+* Merging and debugging
+* Find more readable font and replace
+* Colouring GUI background, buttons, tabs and highlighting text
+* Change GUI for pop ups
+
 ### 11/10/19
 * Helped Tushar with loading custom font in css
+* Implemented displaying images
+* Implemented choosing images
+* Disabling create button until images are chosen and name is entered
 
 ### 08/10/19
 * Disable buttons (search, play, save, moveup, movedown, delete and combine) when not needed
