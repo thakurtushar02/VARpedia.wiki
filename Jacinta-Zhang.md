@@ -21,6 +21,7 @@
 * Implemented displaying images
 * Implemented choosing images
 * Disabling create button until images are chosen and name is entered
+* Adding Quiz video
 
 ### 08/10/19
 * Disable buttons (search, play, save, moveup, movedown, delete and combine) when not needed
