@@ -3,7 +3,7 @@
 ## Work History
 
 ### 13/10/19
-* Change GUI for playing creations
+* Change GUI for playing creations and give credit in README
 * Implemented music selection
 * Merged online and debugging together
 * Test beta
