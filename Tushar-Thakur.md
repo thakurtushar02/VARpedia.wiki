@@ -1,5 +1,28 @@
 # Wiki Page - Tushar Thakur
 ## Edit History
+### 28/10/2019
+- Added user manual to Help button
+- Added Help button to Home, View, and Learn tabs
+- Changed Eclipse name to VARpedia
+- Added more comments explaining long pieces of code
+- Refactored Help class to main
+- Fixed delete issues
+- Fixed merge conflicts
+### 27/10/2019
+- Completed User Manual
+### 26/10/2019
+- Merged code, including comments, to master
+- Started work on User Manual
+### 24/10/2019
+- Added base Help button - doesn't do anything yet.
+- Added styling to Learn tab, including image.
+
+### 22/10/2019
+- Refactored all of the code into separate packages
+- Refactored much of the resource files into one folder, named .resources
+### 14/10/2019
+- Change size of Video player
+- Added UI for ToggleButton
 ### 13/10/2019
 - Added Basic mode and Advanced mode
 - Basic mode skips many areas of creation creating
