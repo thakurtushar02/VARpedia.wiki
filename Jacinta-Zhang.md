@@ -2,6 +2,28 @@
 
 ## Work History
 
+### 28/10/19
+* Attributing new images thumb.png and man.png from pixabay
+* Adding open user manual option to Help button
+* Refactor SelectLines into smaller methods
+* Commenting in SelectLines and AudioManager
+* Attributing code from ACP
+
+### 27/10/19
+* Change ProgressBars into ProgressIndicators
+* Change colour of ProgressIndicators to white
+* Implementing Help button with ContextMenu
+* Crete Help Popups for Help function in Create
+
+### 25/10/19
+* Refactoring methods from Create.java into SelectLines.java, AudioManager.java, SearchManager.java and VideoMaker.java
+
+### 23/10/19
+* Trimming music files and state changes in README
+* Attributing images
+* Attributing font files
+* Include font readme files into Main package
+
 ### 13/10/19
 * Change GUI for playing creations
 * Implemented music selection and give credit in README
