@@ -2,7 +2,7 @@
 
 ## Work History
 
-### 28/10/19
+### 28/10/19 - Group Meeting
 * Attributing new images thumb.png and man.png from pixabay
 * Adding open user manual option to Help button
 * Refactor SelectLines into smaller methods
@@ -18,7 +18,7 @@
 ### 25/10/19
 * Refactoring methods from Create.java into SelectLines.java, AudioManager.java, SearchManager.java and VideoMaker.java
 
-### 23/10/19
+### 23/10/19 - Group Meeting
 * Trimming music files and state changes in README
 * Attributing images
 * Attributing font files
