@@ -10,6 +10,7 @@
 * Implemented colour change to quiz numbers to show user which question they are currently on
 * Refactored Learn class by separating quiz GUI and logic into separate methods
 * Changed Questions to QuestionSet based on feedback
+* Discussed changing Progressbar to ProgressIndicator so that it doesn't look so awkward
 ## 23/10/19 - Group Meeting
 * Discussed faults that needed fixing before the presentation
 * Fixed quiz bug that occurs when deleting a creation in the middle of the quiz. Settled on having creation deletion only deleting the creation instead of also deleting the quiz video as the simplest fix
